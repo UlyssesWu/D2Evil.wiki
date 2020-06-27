@@ -2,7 +2,9 @@ Lincubator is a moc3 to cmo3 decompiler.
 
 Currently, I use Lincubator to offer moc3 -> cmo3 conversion as a **paid** service.
 
-If you need such service, you need to prepare such materials:
+If you need Lincubator service, contact SoumaSumire{at}outlook.jp .
+
+You have to read this page carefully, and then prepare such materials:
 
 * The moc3 file alongside with *.json files and textures
 * The corresponding PSD files with layered images
@@ -23,5 +25,6 @@ The cmo3 will not be 100% same as your original cmo3 project:
 * Deformer Path in original cmo3 can not be recovered, but the motions won't be affected.
 * All metadata in cmo3 is lost, such as ArtMesh names, parameter groups etc.
 * The recovered cmo3 has no associated PSD, if you want to edit the art, you might have to edit it on the texture.
+* However, you can also add a new PSD and Texture Atlas into the project and replace the old art with the new one from new PSD.
 
 You should have a look at https://github.com/Dual-Vector-Foil/Amizin first to see how the recovered cmo3 looks like.
