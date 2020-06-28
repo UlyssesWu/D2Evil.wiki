@@ -22,8 +22,8 @@ The recovered cmo3 can be edited freely, and then exported to moc3 again.
 
 The cmo3 will not be 100% same as your original cmo3 project:
 
-* Deformer Path in original cmo3 can not be recovered, but the motions won't be affected.
-* All metadata in cmo3 is lost, such as ArtMesh names, parameter groups etc.
+* Deformer Path in original cmo3 can not be recovered, but the deformation won't be affected.
+* All metadata in original cmo3 is lost, such as ArtMesh names, parameter groups etc.
 * The recovered cmo3 has no associated PSD, if you want to edit the art, you might have to edit it on the texture.
 * However, you can also add a new PSD and Texture Atlas into the project and replace the old art with the new one from new PSD.
 
