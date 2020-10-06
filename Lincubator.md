@@ -1,16 +1,16 @@
-Lincubator is a moc3 to cmo3 decompiler.
+Lincubator is a moc/moc3 to cmo3 decompiler.
 
-Currently, I use Lincubator to offer moc3 -> cmo3 conversion as a **paid** service.
+Currently, I use Lincubator to offer moc/moc3 -> cmo3 conversion as a **paid** service.
 
 If you need Lincubator service, contact SoumaSumire{at}outlook.jp .
 
 You have to read this page carefully, and then prepare such materials:
 
-* The moc3 file alongside with *.json files and textures
+* The moc/moc3 file alongside with *.json files and textures
 * The corresponding PSD files with layered images
-* Some information to prove you own the copyright of this moc3
+* Some information to prove you own the copyright of this moc/moc3
 
-About the PSD file: It's not required by Lincubator, but I need this to believe you own the copyright of this moc3.
+About the PSD file: It's not required by Lincubator, but I need this to believe you own the copyright of this moc/moc3.
 You can watermark the PSD file and/or shrink canvas size, but it must be layered just like the model parts.
 
 The typical scenarios for Lincubator: You ordered a Live2D model from some modeler, but you didn't get the cmo3 file, and now you want to make some modifications, add some motions/animations or parameters.
