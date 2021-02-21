@@ -2,7 +2,7 @@ Lincubator is a moc/moc3 to cmo3 decompiler.
 
 Currently, I use Lincubator to offer moc/moc3 -> cmo3 conversion as a **paid** service.
 
-If you need Lincubator service, contact SoumaSumire{at}outlook.jp .
+If you need Lincubator service: http://ko-fi.com/ulysses/commissions
 
 You have to read this page carefully, and then prepare such materials:
 
