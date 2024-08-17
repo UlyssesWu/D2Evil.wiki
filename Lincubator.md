@@ -7,16 +7,17 @@ If you need Lincubator service, send an e-mail to me.
 You have to read this page carefully, and then prepare such materials:
 
 * The moc/moc3 file alongside with *.json files and textures
-* The corresponding PSD files with layered images
 * Some information to prove you own the copyright of this moc/moc3
+  * The evidence you provided must be able to prove _you_ owned the exact _model_ you sent to me
 
-About the PSD file: It's not required by Lincubator, but I need this to believe you own the copyright of this moc/moc3.
-You can watermark the PSD file and/or shrink canvas size, but it must be layered just like the model parts.
+The typical scenarios for Lincubator: 
+* You ordered a Live2D model from some modeler, but you didn't get the cmo3 file 
+* You made the model, but have lost the cmo3 file in an unfortunate accident
 
-The typical scenarios for Lincubator: You ordered a Live2D model from some modeler, but you didn't get the cmo3 file, and now you want to make some modifications, add some motions/animations or parameters.
+...and now you want to make some modifications, add some motions/animations or parameters etc.
 
 ## Notice
-The recovered cmo3 will contain "Lincubator" in its metadata. It won't affect the exported moc3 file.
+The recovered cmo3 will contain "Lincubator" mark in its metadata. It won't affect the exported moc3 file.
 
 The recovered cmo3 can be edited freely, and then exported to moc3 again.
 
