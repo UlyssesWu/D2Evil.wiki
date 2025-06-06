@@ -6,6 +6,7 @@ If you need Lincubator service, send an e-mail to me.
 
 You have to read this page carefully, and then prepare such materials:
 
+* Currently, only SDK 4.02 or lower models are supported. SDK 5 models are not supported.
 * The moc/moc3 file alongside with *.json files and textures
 * Some information to prove you own the copyright of this moc/moc3
   * The evidence you provided must be able to prove _you_ owned the exact _model_ you sent to me
