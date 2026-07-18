@@ -1,3 +1,5 @@
+[Attention] There is at least one open-source solution for conversion. Please try it first if possible.
+
 Lincubator is a moc/moc3 to cmo3 decompiler.
 
 Currently, I use Lincubator to offer moc/moc3 -> cmo3 conversion as a **paid** service.
